@@ -1,0 +1,6 @@
+email,name,company,title,employees,country
+ana@acme.com.br,Ana Souza,Acme Ltda,CTO,450,BR
+bruno@gmail.com,Bruno Lima,Loja do Bruno,Owner,4,BR
+carla@bigcorp.mx,Carla Mendes,BigCorp,Gerente de Operações,1200,MX
+diego@startup.io,Diego Rocha,Startup IO,Software Engineer,35,US
+not-an-email,Broken Row,Nowhere,,,
